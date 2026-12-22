@@ -7,7 +7,7 @@ entry.txt UTF-8, 1 to 200 characters, one line.
 
 import os
 
-ENTRY = "These aren't pajamas, they're a soft launch: I got dressed for the day I planned, then the day rescheduled."
+ENTRY = "These aren't pajamas, they're a soft launch: I dressed for the day I planned at 7 a.m., then the day rescheduled itself around the couch."
 LIMIT = 200
 
 
